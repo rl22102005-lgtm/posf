@@ -126,7 +126,8 @@ body.nocam [data-cam]{display:none}
 @media print{
   body{background:#fff}body *{visibility:hidden!important}
   #printArea,#printArea *{visibility:visible!important}
-  #printArea{display:block!important;position:absolute;left:0;top:0;width:100%;padding:20px;color:#000}
+  @page{margin:0}
+  #printArea{display:block!important;position:absolute;left:0;top:0;width:100%;padding:14mm;color:#000}
   #printArea th,#printArea td{border-bottom:1px solid #ddd;padding:6px;text-align:left}
 }
 @media(max-width:420px){.form-grid,.two{grid-template-columns:1fr}.field.full{grid-column:auto}}
